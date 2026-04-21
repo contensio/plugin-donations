@@ -1,0 +1,27 @@
+{
+    "name": "contensio/plugin-donations",
+    "label": "Donations",
+    "description": "Accept one-time or recurring donations via Stripe and PayPal. Goal thermometer, donor wall, embeddable widget.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\Donations\\DonationsServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Donations\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": [
+        {
+            "placement": "content",
+            "label": "Donations",
+            "icon": "bi-heart",
+            "route": "contensio-donations.admin.index",
+            "permission": "plugins.configure"
+        }
+    ],
+    "removable": true
+}
